@@ -1,0 +1,3 @@
+interface:
+  display_name: "个人文风"
+  short_description: "按个人文风起草润色文章，并按需生成简洁浅色的横向架构图或流程图"

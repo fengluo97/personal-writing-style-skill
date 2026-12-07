@@ -1,0 +1,22 @@
+# Credentials and local settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local-only personalization and scratch files
+private/
+local/
+AGENTS.md
+AGENTS.override.md
+*.local.*
+*.bak
+*.tmp
+
+# Editor and platform metadata
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+__pycache__/
