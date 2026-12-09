@@ -2,7 +2,7 @@
 
 一个可继续校准的中文写作 skill，支持文章起草、轻度润色、按文风重写，以及按需生成文章配图。
 
-默认文风自然、温和、简洁连贯，保留必要的解释和短例子，减少重复论证、过密停顿与多余缓和词。文风画像可以按使用者自己的文章继续调整。
+通用文章采用自然、温和、简洁连贯的表达。行业分析优先写业务判断和依据，实操教程、复盘与技术方案按稿件用途选用不同写法。长文章默认用中文数字分章，小节用阿拉伯数字编号。文风画像可以按使用者自己的文章继续调整。
 
 ## 安装
 
@@ -17,6 +17,8 @@ personal-writing-style/
 └── references/
     ├── style-profile.md
     ├── examples.md
+    ├── industry-analysis.md
+    ├── practical-writing.md
     └── article-images.md
 ```
 
@@ -30,6 +32,10 @@ personal-writing-style/
 
 ```text
 用 $personal-writing-style 根据下面的素材起草文章，读者是初学者。
+```
+
+```text
+用 $personal-writing-style 写这份技术方案，交代推荐设计、关键取舍和验收条件。
 ```
 
 ```text
